@@ -29,7 +29,15 @@ esac
 export GUILE_EFFECTIVE_VERSION="$guile_ver"
 
 ./setup && autoreconf -fi
-./configure
+
+case "$os" in
+    macos-*)
+        LDFLAGS="-L/opt/homebrew/lib" CPPFLAGS="-I/opt/homebrew/include" \
+               ./configure
+        ;;
+    *) ./configure ;;
+esac
+
 touch lokke.1.txt
 make -j "$concurrency"
 ./guile --version

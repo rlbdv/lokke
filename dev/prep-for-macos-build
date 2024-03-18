@@ -8,7 +8,7 @@ usage()
 }
 
 guile="${1:-guile}"
-formulae='autoconf automake pcre2 gettext git'
+formulae='autoconf automake gettext git libunistring pcre2'
 
 case "$guile" in
     guile-3.0) brew install $formulae guile ;;
