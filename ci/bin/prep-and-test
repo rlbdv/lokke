@@ -16,9 +16,11 @@ git config --global user.name "Your Name"
 
 case "$os" in
     ubuntu-*)
+        concurrency="$(nproc)"
         sudo -i "$(pwd)/dev/prep-for-debianish-build" "guile-$guile_ver"
         ;;
     macos-*)
+        concurrency="$(sysctl -n hw.logicalcpu)"
         ./dev/prep-for-macos-build "guile-$guile_ver"
         ;;
     *) misuse ;;
@@ -29,7 +31,7 @@ export GUILE_EFFECTIVE_VERSION="$guile_ver"
 ./setup && autoreconf -fi
 ./configure
 touch lokke.1.txt
-make -j4
+make -j "$concurrency"
 ./guile --version
 test $(./guile -c '(format #t "~a.~a" (major-version) (minor-version))') = "$guile_ver"
 git status
