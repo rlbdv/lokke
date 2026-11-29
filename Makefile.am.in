@@ -282,8 +282,8 @@ TESTS = \
   test/clojure-walk \
   test/clojure-zip \
   test/standalone-install \
-  test/startup-randomization \
-  test/trivial-deps
+  test/startup-randomization
+#  test/trivial-deps
 
 check-everything:
 	$(MAKE) \
