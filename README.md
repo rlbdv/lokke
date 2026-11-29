@@ -656,10 +656,12 @@ Definition provided by the [wiktionary](https://en.wiktionary.org/wiki/lokke).
 Additional contacts
 -------------------
 
-* The <a href="mailto:~rlb/lokke@lists.sr.ht">mailing list</a>, which
-  you can subscribe to by sending a message to
+* The [mailing list](https://lists.sr.ht/~rlb/lokke/), which you can
+  send messages to via
+  <a href="mailto:~rlb/lokke@lists.sr.ht">~rlb/lokke@lists.sr.ht</a>,
+  subscribe to via
   <a href="mailto:~rlb/lokke+subscribe@lists.sr.ht">~rlb/lokke+subscribe@lists.sr.ht</a>,
-  and unsubscribe with a message to
+  and unsubscribe from via
   <a href="mailto:~rlb/lokke+unsubscribe@lists.sr.ht">~rlb/lokke+unsubscribe@lists.sr.ht</a>.
   Additional information can be found [here](https://man.sr.ht/lists.sr.ht/).
 
