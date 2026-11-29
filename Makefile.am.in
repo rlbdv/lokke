@@ -295,7 +295,7 @@ lokke_clean += test/tmp
 SUFFIXES = .x .clj.go .scm.go
 
 .c.x:
-	guile-snarf -o $@ $< @GUILE_CFLAGS@ $(AM_CFLAGS)
+	guile-snarf -o $@ $< @GUILE_CFLAGS@ @PCRE2_CFLAGS@ $(AM_CPPFLAGS) @CPPFLAGS@
 
 .clj.go:
 	GUILE=$(CURDIR)/guile \
